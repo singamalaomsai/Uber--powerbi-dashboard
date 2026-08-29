@@ -4,7 +4,15 @@
 ## 📌 Project Overview
 This project is an interactive, multi-page Power BI dashboard designed to analyze Uber ride bookings, revenue, and customer/driver ratings. The dashboard functions as a seamless, app-like experience and utilizes advanced DAX modeling and native SVG vector graphics to deliver a clean, scalable user interface.
 
-![Dashboard Preview]([Insert link to your screenshot here, e.g., ./screenshot.png])
+### 📊 Dashboard Previews
+
+<img width="1441" height="808" alt="Screenshot 2026-08-29 190034" src="https://github.com/user-attachments/assets/7675e00a-740c-4295-83e8-f0f1d23a1987" />
+<img width="1428" height="778" alt="Screenshot 2026-08-29 190054" src="https://github.com/user-attachments/assets/6e5c047c-17fe-4ba4-9a1d-7461328ef44f" />
+<img width="1406" height="781" alt="Screenshot 2026-08-29 190116" src="https://github.com/user-attachments/assets/c1db2104-c411-4968-8095-ef34cd031dcf" />
+<img width="1426" height="767" alt="Screenshot 2026-08-29 190156" src="https://github.com/user-attachments/assets/1204ed7c-9f15-4dfc-8346-a743486d639b" />
+<img width="1429" height="768" alt="Screenshot 2026-08-29 190219" src="https://github.com/user-attachments/assets/7b07f279-d695-4d7e-880b-3d584a482675" />
+<img width="1419" height="773" alt="Screenshot 2026-08-29 190238" src="https://github.com/user-attachments/assets/2bd10c85-7c05-4dd3-9324-97901dee63e0" />
+
 
 ## 🛠️ Technical Highlights & Skills Demonstrated
 
